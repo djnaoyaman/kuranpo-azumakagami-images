@@ -63,7 +63,9 @@ function filterEntries() {
 
 function picture(entry, useThumbnail) {
   const img = document.createElement("img");
-  img.alt = entry.alt;
+  const description = entry.alt?.trim() || entry.caption?.trim();
+  const context = `『吾妻鏡』第${entry.number}話「${entry.title}」の挿絵`;
+  img.alt = description ? `${context}。${description}` : context;
   img.decoding = "async";
   const isThumbnail = useThumbnail && entry.thumbnail && entry.thumbnail !== entry.image;
   if (useThumbnail) img.loading = "lazy";
@@ -95,6 +97,9 @@ function card(entry, index) {
   const title = node.querySelector(".artwork-title");
   title.href = entry.article;
   title.textContent = entry.title;
+  const reading = node.querySelector(".artwork-reading");
+  reading.href = entry.article;
+  reading.setAttribute("aria-label", `第${entry.number}話「${entry.title}」の本文を読む`);
   node.querySelector(".artwork-label").textContent = episodeLabel(entry);
   node.querySelector(".artwork-date").textContent = entry.period;
   return node;

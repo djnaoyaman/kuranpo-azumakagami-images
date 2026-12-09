@@ -4,11 +4,55 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="くらんぽ版『吾妻鏡』の挿絵ギャラリー。巻や話数で絵を探して、その場面の本文を読めます。">
+  <meta name="author" content="クランポック">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="鎌・くらんぽ">
+  <meta property="og:title" content="吾妻鏡 挿絵ギャラリー｜くらんぽ">
+  <meta property="og:description" content="くらんぽ版『吾妻鏡』の挿絵を巻・話数・題名から探し、気になった場面の本文へ。">
+  <meta property="og:url" content="https://djnaoyaman.github.io/kuranpo-azumakagami-images/">
+  <meta property="og:image" content="https://djnaoyaman.github.io/kuranpo/azumakagami/cards/335-81050e262014.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="『吾妻鏡』第335話「山家の紅葉」の挿絵。紅葉に囲まれた山道に僧の一行と遠くの山並みが見える。">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#f6efe3">
   <title>吾妻鏡 挿絵ギャラリー｜くらんぽ</title>
   <link rel="canonical" href="https://djnaoyaman.github.io/kuranpo-azumakagami-images/">
+  <link rel="sitemap" type="application/xml" href="./sitemap.xml">
   <link rel="stylesheet" href="./gallery.css">
   <script src="./gallery.js" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "吾妻鏡 挿絵ギャラリー",
+      "url": "https://djnaoyaman.github.io/kuranpo-azumakagami-images/",
+      "inLanguage": "ja",
+      "description": "くらんぽ版『吾妻鏡』の公開済み挿絵を集めた目録。巻や話数から挿絵と本文を探せます。",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "鎌・くらんぽ",
+        "url": "https://djnaoyaman.github.io/kuranpo/"
+      },
+      "about": {
+        "@type": "CreativeWorkSeries",
+        "name": "くらんぽ版『吾妻鏡』",
+        "url": "https://djnaoyaman.github.io/kuranpo/azumakagami/"
+      },
+      "editor": {
+        "@type": "Person",
+        "name": "クランポック",
+        "url": "https://djnaoyaman.github.io/kuranpo/profile.html"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "name": "第335話「山家の紅葉」の挿絵",
+        "contentUrl": "https://djnaoyaman.github.io/kuranpo/azumakagami/335-episode.webp"
+      }
+    }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#gallery">挿絵一覧へ移動</a>
@@ -35,7 +79,7 @@
       </div>
       <figure class="hero-feature">
         <a href="https://djnaoyaman.github.io/kuranpo/azumakagami/335.html">
-          <img src="https://djnaoyaman.github.io/kuranpo/azumakagami/335-episode.webp" width="1727" height="910" fetchpriority="high" alt="紅葉に囲まれた山道で、手前に僧の後ろ姿があり、奥に二人と山並みが見える。">
+          <img src="https://djnaoyaman.github.io/kuranpo/azumakagami/335-episode.webp" width="1727" height="910" fetchpriority="high" alt="『吾妻鏡』第335話「山家の紅葉」の挿絵。紅葉に囲まれた山道で、手前に僧の後ろ姿があり、奥に二人と山並みが見える。">
           <figcaption>
             <span><small>巻三 ・ 第335話</small><strong>山家の紅葉</strong></span>
             <span class="feature-arrow" aria-hidden="true">↗</span>
@@ -66,11 +110,12 @@
         </div>
       </div>
       <div class="volume-filters" id="volume-filters" role="group" aria-label="巻で絞り込む"></div>
+      <a class="volume-index-link" href="./volumes/">巻ごとの挿絵目録 <span aria-hidden="true">↗</span></a>
       <p class="gallery-message" id="gallery-message" hidden></p>
       <div class="gallery-grid" id="gallery-grid"></div>
       <div class="more-row"><button class="more-button" id="gallery-more" type="button" hidden>さらに表示 <span aria-hidden="true">＋</span></button></div>
       <noscript>
-        <p class="gallery-message">一覧の絞り込みにはJavaScriptが必要です。各話の挿絵は本文でもご覧いただけます。</p>
+        <p class="gallery-message">絞り込みにはJavaScriptが必要です。巻ごとの挿絵目録はそのまま開けます。</p>
         <p><a href="https://djnaoyaman.github.io/kuranpo/azumakagami/">『吾妻鏡』の目次へ</a></p>
       </noscript>
     </section>
@@ -83,6 +128,7 @@
         <p class="artwork-label"></p>
         <h3><a class="artwork-title"></a></h3>
         <p class="artwork-date"></p>
+        <a class="artwork-reading">本文を読む <span aria-hidden="true">↗</span></a>
       </div>
     </article>
   </template>
@@ -110,7 +156,10 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <span>くらんぽ版『吾妻鏡』</span>
+      <nav class="footer-credits" aria-label="関連サイト">
+        <a href="https://djnaoyaman.github.io/kuranpo/">鎌・くらんぽ</a>
+        <span>編集 <a rel="author" href="https://djnaoyaman.github.io/kuranpo/profile.html">クランポック</a></span>
+      </nav>
       <a href="#gallery-title">上に戻る <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
