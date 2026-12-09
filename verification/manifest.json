@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "asset_base": "https://djnaoyaman.github.io/kuranpo-azumakagami-images/",
+  "episodes": [
+    1008,
+    1008
+  ],
+  "images": [
+    {
+      "path": "verification/1008-episode-2874c4d7aba5.webp",
+      "sha256": "2874c4d7aba5abd50a51d0f7f7939dcb7f49018f53c7adb5582efa9e0658d69c",
+      "bytes": 684102,
+      "width": 1536,
+      "height": 1024,
+      "mime": "image/webp"
+    },
+    {
+      "path": "verification/1008-2e2968a7f99d.jpg",
+      "sha256": "970bfdefa83fb1b25bbf94071085a7ef2cb8dbe45fd5b1778ec1edb48966a8bf",
+      "bytes": 282306,
+      "width": 1200,
+      "height": 630,
+      "mime": "image/jpeg"
+    }
+  ]
+}
