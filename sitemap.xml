@@ -3092,5 +3092,17 @@
     <image:image>
       <image:loc>https://djnaoyaman.github.io/kuranpo/azumakagami/1020-episode.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/kuranpo/azumakagami/1021-episode.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://djnaoyaman.github.io/kuranpo-azumakagami-images/volumes/10.html</loc>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/kuranpo/azumakagami/1022-episode.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://djnaoyaman.github.io/kuranpo/azumakagami/1023-episode.webp</image:loc>
+    </image:image>
   </url>
 </urlset>
